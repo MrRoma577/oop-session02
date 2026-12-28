@@ -1,0 +1,15 @@
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\bin\Debug\net10.0\Gnet_oop2.exe
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\bin\Debug\net10.0\Gnet_oop2.deps.json
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\bin\Debug\net10.0\Gnet_oop2.runtimeconfig.json
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\bin\Debug\net10.0\Gnet_oop2.dll
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\bin\Debug\net10.0\Gnet_oop2.pdb
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.AssemblyInfoInputs.cache
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.AssemblyInfo.cs
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.csproj.CoreCompileInputs.cache
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.dll
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\refint\Gnet_oop2.dll
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.pdb
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.genruntimeconfig.cache
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\ref\Gnet_oop2.dll
+C:\Users\Main\source\repos\Gnet_oop2.sol\Gnet_oop2\obj\Debug\net10.0\Gnet_oop2.csproj.Up2Date
